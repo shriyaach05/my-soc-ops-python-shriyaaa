@@ -3,14 +3,39 @@
 <head>
 <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#0a0e27">
     <meta name="description" content="Social Bingo - Find people who match the questions!">
-    <title>Soc Ops - Social Bingo</title>
+    <title>Soc Ops - Space Bingo</title>
     <link rel="stylesheet" href="/static/css/app.css">
     <link rel="icon" type="image/png" href="/static/favicon.png">
     <script src="/static/js/htmx.min.js"></script>
 </head>
 <body>
+    <!-- Space Elements -->
+    <div class="space-elements">
+        <!-- Planets -->
+        <div class="planet planet-1">🪐</div>
+        <div class="planet planet-2">🌍</div>
+        <div class="planet planet-3">🔴</div>
+
+        <!-- Asteroids -->
+        <div class="asteroid asteroid-1">⬤</div>
+        <div class="asteroid asteroid-2">◆</div>
+        <div class="asteroid asteroid-3">■</div>
+
+        <!-- UFOs -->
+        <div class="ufo ufo-1">🛸</div>
+        <div class="ufo ufo-2">🛸</div>
+
+        <!-- Shooting Stars -->
+        <div class="shooting-star star-1"></div>
+        <div class="shooting-star star-2"></div>
+
+        <!-- Nebula Clouds -->
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+    </div>
+
     <div id="app">
         {% block content %}{% endblock %}
     </div>

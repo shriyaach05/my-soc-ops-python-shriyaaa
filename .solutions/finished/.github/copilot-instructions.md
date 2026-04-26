@@ -52,3 +52,29 @@ Uses custom CSS utility classes (Tailwind-like) in `app/static/css/app.css`:
 - `GameSession` manages game state server-side
 - State persisted via signed cookies (itsdangerous)
 - HTMX handles partial page updates without full reloads
+
+## Design Guide
+
+### Frontend Design Principles
+Follow the guidelines in `.github/instructions/frontend-design.instructions.md`:
+- Create distinctive, creative designs that avoid generic "AI slop" aesthetics
+- Choose unique typography (avoid Arial, Inter, Roboto; opt for distinctive fonts)
+- Use cohesive color themes with dominant colors and sharp accents; leverage CSS variables
+- Incorporate motion and animations for high-impact moments (page loads, micro-interactions)
+- Design atmospheric backgrounds with gradients, patterns, or contextual effects
+- Match implementation complexity to the aesthetic vision (maximalist vs. minimalist)
+
+### CSS Utilities & Styling
+Refer to `.github/instructions/css-utilities.instructions.md` for available utility classes in `app/static/css/app.css`:
+- **Layout**: `.flex`, `.grid`, `.items-center`, etc.
+- **Spacing**: `.p-4`, `.mb-2`, `.mx-auto`, etc.
+- **Colors**: `.bg-accent`, `.bg-marked`, `.text-gray-700`, etc.
+- **Typography**: Limited sizes (`.text-xs` to `.text-5xl`), weights, alignment
+- **Borders/Shadows**: `.rounded`, `.shadow-sm`, etc.
+- **Animation**: `.transition-all`, `.animate-[bounce_0.5s_ease-out]`
+
+**Best Practices**:
+- Compose utilities for complex layouts
+- Add new utilities to `app.css` following existing patterns
+- Use CSS variables for theming
+- Keep specificity low; utilities should be single-purpose
